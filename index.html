@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Birthday Surprise For You 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" class="loader">
+  <div class="loader-orb">💗</div>
+  <p class="script">A special surprise is loading...</p>
+  <div class="load-track"><span id="loadBar"></span></div>
+  <small id="loadText">Getting the magic ready ✨</small>
+</div>
+
+<div class="ambient" aria-hidden="true"><span>♥</span><span>✦</span><span>♥</span><span>✧</span><span>♥</span><span>✦</span><span>♥</span></div>
+<header class="topbar">
+  <a class="brand" href="#" onclick="showPage(0);return false;">♡ Us</a>
+  <nav>
+    <button onclick="showPage(0)">Home</button>
+    <button onclick="showPage(1)">Quiz</button>
+    <button onclick="showPage(2)">Memories</button>
+    <button onclick="showPage(3)">Gift</button>
+    <button onclick="showPage(4)">Cake</button>
+  </nav>
+  <button class="music" id="musicBtn" onclick="toggleMusic()">♫ Music: Off</button>
+</header>
+
+<main>
+<section class="page active" id="p0">
+  <div class="hero">
+    <div class="eyebrow">A little gift made with a lot of love and care</div>
+    <h1 class="script">Happy Birthday<br><em id="heroName">Sneha</em> <span>♥</span></h1>
+    <p class="lead">Today, the whole universe gets to celebrate someone as wonderful as you.</p>
+    <div class="hero-art">
+      <div class="moon"></div><div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+      <div class="gift3d"><div class="gift-lid"><i></i></div><div class="gift-box"><b></b><i></i></div><div class="bow">♡</div></div>
+      <div class="rose rose1">🌹</div><div class="rose rose2">🌹</div>
+    </div>
+    <button class="primary big" onclick="showPage(1)">Start Our Birthday Adventure <span>→</span></button>
+    <div class="hint">A quiz • memories • a mystery gift • one birthday wish</div>
+  </div>
+</section>
+
+<section class="page" id="p1">
+  <div class="section-head"><span class="tag">01 / PLAY</span><h2 class="script">Fun Love Quiz <span>♥</span></h2><p>Let's see how well you know our little story.</p></div>
+  <div class="quiz-card">
+    <div class="quiz-count" id="quizCount">Question 1 of 6</div>
+    <h3 id="quizQuestion">Sbse jada sundar kon hai? 😍</h3>
+    <div class="answers" id="answers"></div>
+    <p class="quiz-feedback" id="quizFeedback">Pick the answer that feels right 💕</p>
+    <button class="primary" id="quizNext" onclick="nextQuiz()">Next Question →</button>
+  </div>
+  <button class="ghost" onclick="showPage(2)">Skip to memories</button>
+</section>
+
+<section class="page" id="p2">
+  <div class="section-head"><span class="tag">02 / REMEMBER</span><h2 class="script"> Beautiful Memories 🖼️<span>♡</span></h2><p>Little moments that mean so much.</p></div>
+  <div class="slideshow">
+    <button class="arrow left" onclick="changeSlide(-1)" aria-label="Previous photo">‹</button>
+    <div class="photo-frame">
+      <img id="slideImg" src="s4.jpg" alt="A favorite memory">
+      <div class="photo-caption"><strong id="slideTitle">first favorite moment</strong><span id="slideCaption">A memory worth keeping forever 💗</span></div>
+    </div>
+    <button class="arrow right" onclick="changeSlide(1)" aria-label="Next photo">›</button>
+  </div>
+  <div class="dots" id="dots"></div>
+  <button class="primary" onclick="showPage(3)">Open Your Mystery Gift 🎁</button>
+</section>
+
+<section class="page" id="p3">
+  <div class="section-head"><span class="tag">03 / SURPRISE</span><h2 class="script">A Mystery Gift <span>🎁</span></h2><p>Tap the box and see what's waiting inside.</p></div>
+  <div class="gift-stage">
+    <button class="big-gift" id="bigGift" onclick="openGift()" aria-label="Open birthday gift"><span class="gift-ribbon"></span><span class="gift-bow">♡</span><span class="gift-label">For you</span></button>
+    <div class="gift-glow"></div>
+  </div>
+  <div class="gift-message" id="giftMessage">
+    <div class="mini-heart">💖</div><h3>You are such a beautiful part of this world.</h3>
+    <p>My gift is a reminder: keep smiling, keep dreaming, and never forget how special i am for u😝. wthout you days are just like holi without colours, diwali without sparkles😑, and thank you for making me laughter, giving support, and unforgettable memories through the years..🥰🎈🎆🧡</p>
+    <button class="primary" onclick="showPage(4)">Make a Birthday Wish →</button>
+  </div>
+  <p id="giftHint">One little tap… a whole lot of magic ✨</p>
+</section>
+
+<section class="page" id="p4">
+  <div class="section-head"><span class="tag">04 / MAKE A WISH</span><h2 class="script">Make a Wish! <span>✨</span></h2><p>Take a deep breath and blow out your birthday candles.</p></div>
+  <div class="cake-scene">
+    <div class="cake-candles">
+      <button class="candle" data-candle="0" onclick="blowOne(0)" aria-label="Blow candle one"><span class="flame">🔥</span><i></i></button>
+      <button class="candle" data-candle="1" onclick="blowOne(1)" aria-label="Blow candle two"><span class="flame">🔥</span><i></i></button>
+      <button class="candle" data-candle="2" onclick="blowOne(2)" aria-label="Blow candle three"><span class="flame">🔥</span><i></i></button>
+      <button class="candle" data-candle="3" onclick="blowOne(3)" aria-label="Blow candle four"><span class="flame">🔥</span><i></i></button>
+    </div>
+    <div class="cake-top"><span>♡</span><span>♡</span><span>♡</span></div>
+    <div class="cake-middle"></div><div class="cake-bottom"></div>
+    <div class="cake-plate"></div>
+  </div>
+  <div class="cake-actions">
+    <button class="primary" onclick="startMic()">🎤 Blow into microphone</button>
+    <button class="ghost" onclick="blowAll()">💨 Tap to blow candles</button>
+  </div>
+  <p id="micStatus">Microphone works on localhost or HTTPS. Tap-to-blow always works.</p>
+  <div id="wishMessage" class="wish-message"><h3>Wish made! ✨</h3><p>May your year be filled with laughter, magic, and beautiful surprises.</p><button class="primary" onclick="showPage(5)">See your final surprise 💌</button></div>
+</section>
+
+<section class="page" id="p5">
+  <div class="finale">
+    <div class="fireworks" aria-hidden="true">✦　✧　✦　✧　✦</div>
+    <div class="section-head"><span class="tag">05 / JUST FOR YOU</span><h2 class="script">A Little Letter <span>💌</span></h2></div>
+    <article class="letter">
+      <div class="letter-flower">🌹</div>
+      <p>My dear <span id="letterName">birthday girl</span>,</p>
+      <p>On your special day, I just want you to know how much happiness your smile brings. You deserve kindness, wonderful adventures, and a thousand reasons to feel proud of yourself.</p>
+      <p>May every wish you make today bring you closer to your dreams. Keep being your lovely, unique self—and keep shining.</p>
+      <h3 class="script">Happy Birthday, My Love! <span>♥</span></h3>
+      <p class="signature">Made especially for you ✨</p>
+    </article>
+    <button class="primary big" onclick="celebrate()">Celebrate Again 🎉</button>
+    <button class="ghost" onclick="showPage(0)">Replay the adventure ↻</button>
+  </div>
+</section>
+</main>
+
+<footer>Made with <span>♥</span> and birthday magic</footer>
+<div id="confettiLayer"></div>
+<audio id="birthdayAudio" preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
